@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cakerecepten (Junior — opgesplitst)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Cakerecepten</h1>
+
+  <div class="toolbar">
+    <input id="searchInput" type="search" placeholder="Zoekterm..." />
+    <select id="filterSelect">
+      <option value="all">Alles</option>
+      <option value="author">Auteur</option>
+      <option value="name">Receptnaam</option>
+      <option value="ingredient">Ingrediënt</option>
+    </select>
+    <button id="btnSearch">Zoeken</button>
+  </div>
+
+  <div class="actions">
+    <button id="btnShowAll">Toon alle recepten</button>
+    <button id="btnShowAuthors">Toon auteurs met recepten</button>
+  </div>
+
+  <div id="output"></div>
+
+  <!-- JS-bestanden in eenvoudige volgorde (zonder modules) -->
+  <script src="js/data.js" defer></script>
+  <script src="js/dom.js" defer></script>
+  <script src="js/showAllRecipes.js" defer></script>
+  <script src="js/showAuthors.js" defer></script>
+  <script src="js/search.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+/* Simpele opmaak voor junior niveau (opgesplitst) */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 12px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.small {
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+details summary {
+  cursor: pointer;
+  font-weight: bold;
+}
